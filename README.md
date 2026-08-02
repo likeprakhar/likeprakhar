@@ -1,10 +1,28 @@
-- 👋 Hi, I’m @PrakharVasishtha
-- 👀 I’m interested in developing high impact softwares.
-- 🌱 I’m a full stack developer, and my skills are Algorithms, Software Design, Python, SQL, Linux, HTML, CSS, Javascript.
-- 💞️ I’m looking to collaborate on a high impact tech project.
-- 📫 Feel free to reach me : twitter @prakharvasishth email @ prakharvasishtha9 at gmail .com
+# Hi there, I'm Prakhar 👋
 
-<!---
-PrakharVasishtha/PrakharVasishtha is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm a Developer and Data/Automation Enthusiast based in India. By day, I work in public administration; by night, I build automated financial tools, web scrapers, and data pipelines. 
+
+Currently preparing to bridge applied software engineering with academic research.
+
+---
+
+### 💻 Core Tech Stack
+* **Languages:** Python, SQL, JavaScript
+* **Automation & Scraping:** Playwright, BeautifulSoup, Selenium
+* **Data & Analytics:** Pandas, NumPy, Matplotlib
+* **Tools & OS:** Git, Linux, Bash
+
+---
+
+### 🚀 Key Focus Areas & Projects
+* **Financial Data Automation:** Automated equity/IPO tracking systems, market data scraping, and trading analytics tools.
+* **Media & Utility Tools:** media processing and management.
+
+
+---
+
+### 📬 Connect with Me
+* 🌐 GitHub Projects: https://github.com/PrakharVasishtha?tab=projects
+* Linkedin: https://www.linkedin.com/in/prakharv/
+* Facebook: https://www.facebook.com/prakhar.vasishtha/
+* ✉️ Contact: prakharvasishtha9@gmail.com
